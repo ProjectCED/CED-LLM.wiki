@@ -73,4 +73,9 @@ After running the command press star to add it to favorite list
 
 ![image](https://github.com/user-attachments/assets/8ac7cf14-ada4-4dfe-9122-bab9ff3a0d1f)
 
+# Bloom
+
+Bloom is a graphical version of Neo4j Browser. Doesn't need to know cypher query language to use. Had some problems launching it at some times, restarting program/database seemed to work... (maybe)
+
+![image](https://github.com/user-attachments/assets/bdef54de-3648-475a-87af-4f5221a02d41)
 
