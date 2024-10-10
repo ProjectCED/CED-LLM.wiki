@@ -1,6 +1,7 @@
 ## Creating a new branch (do this BEFORE doing any changes to the code, and switch to main branch before ('git switch main')):
 
 git checkout -b "ticketnumber-branch-name"
+
 (keep the quotations)
 
 ## Saving changes (locally, so not yet online)
@@ -15,12 +16,14 @@ git add path/to/folder/
 THEN
 
 git commit -m "what has been changed"
+
 (keep the quotations)
 
 ## To push a new branch to our GitHub:
 Save changes first (see above)
 
 git push --set-upstream origin ticketnumber-branch-name
+
 (no quotations)
 
 ### Pushing to an existing branch (so after making even more changes)
