@@ -59,8 +59,6 @@ Neo4j Desktop app:
 
 # Useful stuff in Neo4j Browser
 
-### Show all nodes
-
 Write these querys at top one at a time to add them in favorite list:
 - `MATCH (n) DETACH DELETE n`   (delete everything)
 - `MATCH (n) RETURN n`   (show everything)
