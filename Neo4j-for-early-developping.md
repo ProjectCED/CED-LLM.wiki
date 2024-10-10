@@ -4,7 +4,7 @@ https://neo4j.com/deployment-center/
 
 Install can be done in 3 ways, but one way is the easiest to get started without much hassle:
 
-Neo4j Desktop app:
+Neo4j Desktop app (be sure to choose correct OS):
 - Requires a phone number to download
 - Put "Tampere University" as company
 - They give an activation code to register the product, but this is optional. I skipped this (asked when starting the program for the first time).
