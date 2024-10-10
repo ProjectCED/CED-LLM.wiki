@@ -39,7 +39,7 @@ Neo4j Desktop app:
 
 ![image](https://github.com/user-attachments/assets/441bdad7-5c2c-4bf5-a718-e09be801c138)
 
-- Make new user (these credentials go to .env -file) and be sure to give it 'admin'-role.
+- Make a new user (**these credentials go to .env -file**) and be sure to give it 'admin'-role.
 
 ![image](https://github.com/user-attachments/assets/c4e279f5-69c1-4382-855b-8f3b9491b2ec)
 
