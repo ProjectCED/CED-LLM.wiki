@@ -29,7 +29,7 @@ Neo4j Desktop app (be sure to choose correct OS):
 
 ![image](https://github.com/user-attachments/assets/0087b088-3b16-40fd-972a-71560ea1c538)
 
-- After database is active and it's not "fetching" anything, it should be good to use. If it's stuck on "fetching..." our application might not get connection to work, naming it 'neo4j' seemed to solve it for me.
+- If it's stuck on "fetching..." our application might not get connection to work, naming it 'neo4j' seemed to solve it for me.
 
 - Press open to launch Neo4j Browser on the database.
 
