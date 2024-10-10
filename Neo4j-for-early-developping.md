@@ -67,7 +67,7 @@ After running the command press star to add it to favorite list
 
 ![image](https://github.com/user-attachments/assets/0d538c76-38ff-4f2a-aeea-129e2c083c7b)
 
-# Log files
+# Logs location
 
 ![image](https://github.com/user-attachments/assets/8ac7cf14-ada4-4dfe-9122-bab9ff3a0d1f)
 
