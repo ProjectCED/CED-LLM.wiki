@@ -10,7 +10,7 @@ Neo4j Desktop app (be sure to choose correct OS):
 - They give an activation code to register the product, but this is optional. I skipped this (asked when starting the program for the first time).
 
 # First launch
-- Neo4j Desktop automatically creates the movie-example, you can use this (`debug_clear_all()` or `MATCH (n) DETACH DELETE n` ) or just start a new project.
+- Neo4j Desktop automatically creates the movie-example, you can use this (`debug_clear_all()` or `MATCH (n) DETACH DELETE n` ) or start a new project.
 
 - New project:
 
