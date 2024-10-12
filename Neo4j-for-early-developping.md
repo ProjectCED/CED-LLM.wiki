@@ -20,7 +20,7 @@ Neo4j Desktop app (be sure to choose correct OS):
 
 ![image](https://github.com/user-attachments/assets/b3bb6b65-7970-4ba9-b7fc-ac05040afd0c)
 
-- Just to be save, name this 'neo4j'. Password can be anything.
+- Just to be save, name this 'neo4j'. Password can be anything (not .dev related).
 
 ![image](https://github.com/user-attachments/assets/9d298edf-31fc-4bc1-9d1d-c08c33a3d430)
 
