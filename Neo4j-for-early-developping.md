@@ -43,7 +43,7 @@ Neo4j Desktop app (be sure to choose correct OS):
 
 ![image](https://github.com/user-attachments/assets/c4e279f5-69c1-4382-855b-8f3b9491b2ec)
 
-# Installing plugins (not yet used)
+# Installing plugins (APOC)
 - Clicking on database name -bar (neo4j 5.20.0 active...) will pop up Plugins on the side. Choose to install APOC.
 
 ![image](https://github.com/user-attachments/assets/d2bcd99f-ee0b-4778-a63c-87f16e9ea299)
