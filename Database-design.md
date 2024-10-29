@@ -5,6 +5,7 @@ Changes from [Version 4](https://github.com/user-attachments/files/17553667/Data
 
 Notes:
 - some attributes might not be on the enum lists (database.py)
+- Dataset node currently handled by just having filename on it's parent node. (no Dataset-nodes used yet)
 
 
 
