@@ -1,6 +1,10 @@
-Version 4
+[Version 5](https://github.com/user-attachments/files/17553647/Database.design.v5.pdf)
+
+Changes from [Version 4](https://github.com/user-attachments/files/17553667/Database.design.v4.pdf):
+- Removed relationship (Data-model) -> (Result-Blueprint). Blueprint variant doesn't need to know about data-model.
 
 Notes:
 - some attributes might not be on the enum lists (database.py)
 
-![Database design v4](https://github.com/user-attachments/assets/ce20691a-65e2-488c-b81e-929b74640c80)
+
+
