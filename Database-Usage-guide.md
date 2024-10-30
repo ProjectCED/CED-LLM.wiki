@@ -71,9 +71,14 @@ Implemented using Enum-library. NodeProperties acts as "parent"-class and all in
 ***
 
 ## Public functions
+Database-class implemented as a Singleton. So you can create new Database() at will.
+
 Usage:
 
-`from app.database import Database, NodeProperties`
+`from app.database import Database, NodeProperties
+
+db = Database()
+`
 
 ### Connections
 Directional relationships between (a_id_value)-[rel]->(a_id_value).
