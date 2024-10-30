@@ -81,7 +81,7 @@ db = Database()
 `
 
 ### Connections
-Directional relationships between (a_id_value)-[rel]->(a_id_value).
+Directional relationships between (A)-[RELATIONSHIP]->(B).
 
 Function name acts as restriction for typos.
 
