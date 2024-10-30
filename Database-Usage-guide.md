@@ -125,7 +125,6 @@ Special cases:
 
 ### Special cases:
 - Copy blueprint to used-variant: `copy_to_used_blueprint_node(id)`
-- 
 
 ### Getting private variable id_type
 Not sure if needed. Returns property name used as ID.
@@ -133,8 +132,19 @@ Not sure if needed. Returns property name used as ID.
 General usage: `get_<node_label>_id_type()`
 
 
+***
 
+## Dummy database
+Fills database with data to quickly test things in backend/frontend.
 
+Usage:
+
+`from app.database_dummy import DatabaseDummy
+
+DatabaseDummy()
+`
+
+To add more things in it. There is guidance in the file: database_dummy.py
 
 
 
