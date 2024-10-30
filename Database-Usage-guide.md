@@ -3,7 +3,7 @@
 Includes 3 different areas:
 - [Node properties](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#node-properties) for making sure there won't be typos elsewhere relating to property names.
 - [Public functions](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#public-functions)
-- Dummy database. A pre-filled database for quickly testing elsewhere (backend/frontend).
+- [Dummy database](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#dummy-database). A pre-fills database for quickly testing elsewhere (backend/frontend).
 
 ### Node labels:
 All ID's being unique.
