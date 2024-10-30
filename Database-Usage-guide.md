@@ -5,6 +5,8 @@ Includes 3 different areas:
 - [Public functions](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#public-functions)
 - [Dummy database](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#dummy-database). A pre-fills database for quickly testing elsewhere (backend/frontend).
 
+Might be useful to also see [database design](https://github.com/ProjectCED/CED-LLM/wiki/Database-design)
+
 ### Node labels:
 All ID's being unique.
 
