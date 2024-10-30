@@ -5,16 +5,6 @@ Includes 3 different areas:
 - Public functions
 - Dummy database. A pre-filled database for quickly testing elsewhere (backend/frontend).
 
-## Node properties
-
-Usage:
-`from app.database import NodeProperties`
-`NodeProperties.<node_label>.<property_name>`
-Example:
-`NodeProperties.UserSettings.NAME` for accessing `'name'`-property
-
-Implemented using Enum-library. NodeProperties acts as "parent"-class and all individual node-labels are it's children classes.
-
 ### Node labels:
 All ID's being unique
 All nodes include unit-testing related enums TEST_PASS and TEST_FAIL.
@@ -57,6 +47,44 @@ Work in progress, this might be outdated as new properties can be added at any t
   - FILENAME (Dataset filename, replaces node usage)
   - RESULT (analysis result string)
   - DATETIME (when node was created, replacement for name)
+
+
+## Node properties
+Usage:
+`NodeProperties.<node_label>.<property_name>`
+Example:
+`NodeProperties.UserSettings.NAME` for accessing `'name'`-property in UserSettings
+
+Implemented using Enum-library. NodeProperties acts as "parent"-class and all individual node-labels are it's children classes.
+
+## Public functions
+Usage:
+`from app.database import Database, NodeProperties`
+
+### Connections
+Directional relationships between (a_id_value)-[rel]->(a_id_value)
+Function name acts as restriction for typos.
+
+- `connect_dataset_to_data_model(a, b)`
+- `connect_dataset_to_analyze_model(a, b)`
+- `connect_dataset_to_project(a, b)`
+- `connect_result_blueprint_to_project(a, b)`
+- `connect_used_blueprint_to_result_blueprint(a, b)`
+
+### Adding new nodes
+Adds empty node to database and returns it's ID.
+
+General usage: `add_<node_label>_node()`
+
+Special cases:
+- On creating UserSettings, it is needed to also give 'user_name' as parameter.
+
+### Creating/modifying property values
+
+General usage: `set_<node_label>_property(id, new_data)`
+
+
+
 
 
 
