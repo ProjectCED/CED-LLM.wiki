@@ -6,8 +6,10 @@ Includes 3 different areas:
 - Dummy database. A pre-filled database for quickly testing elsewhere (backend/frontend).
 
 ### Node labels:
-All ID's being unique
+All ID's being unique.
+
 All nodes include unit-testing related enums TEST_PASS and TEST_FAIL.
+
 Work in progress, this might be outdated as new properties can be added at any time.
 
 - GlobalSettings
@@ -53,9 +55,12 @@ Work in progress, this might be outdated as new properties can be added at any t
 
 ## Node properties
 Usage:
+
 `NodeProperties.<node_label>.<property_name>`
+
 Example:
-`NodeProperties.UserSettings.NAME` for accessing `'name'`-property in UserSettings
+
+`set_user_settings_property(<id>, NodeProperties.UserSettings.NAME, <new_data>)` for accessing `'name'`-property in UserSettings
 
 Implemented using Enum-library. NodeProperties acts as "parent"-class and all individual node-labels are it's children classes.
 
@@ -63,10 +68,12 @@ Implemented using Enum-library. NodeProperties acts as "parent"-class and all in
 
 ## Public functions
 Usage:
+
 `from app.database import Database, NodeProperties`
 
 ### Connections
-Directional relationships between (a_id_value)-[rel]->(a_id_value)
+Directional relationships between (a_id_value)-[rel]->(a_id_value).
+
 Function name acts as restriction for typos.
 
 - `connect_dataset_to_data_model(a, b)`
@@ -81,11 +88,14 @@ Adds empty node to database and returns it's ID.
 General usage: `add_<node_label>_node()`
 
 Special cases:
-- On creating UserSettings, it is needed to also give 'user_name' as parameter.
+- On creating UserSettings, it is needed to also give 'user_name' as a parameter.
 
 ### Creating/modifying property values
 
-General usage: `set_<node_label>_property(id, new_data)`
+General usage: `set_<node_label>_property(id, property_name, new_data)`
+
+Special cases:
+- For Dataset(node) case, there is no property_name parameter.
 
 ### Removing property value
 This also removes property (the "property_name" part)
@@ -104,9 +114,25 @@ On the background there can be 2 things happening:
 
 General usage: `delete_<node_label>(id)`
 
+### Get list of nodes
+Returns a list from specific node labels: ID and (NAME or DATETIME) depending on which node label.
+
+General usage: `lookup_<node_label>_nodes()`
+
+Special cases:
+- For UsedDatasets: `lookup_used_dataset_nodes_used_data_model(parent_node_id)`
+- For UsedDataModel: `lookup_used_data_model_nodes_result_blueprint(parent_node_id)`
+
+### Special cases:
+- Copy blueprint to used-variant: `copy_to_used_blueprint_node(id)`
+- 
+
 ### Getting private variable id_type
 Not sure if needed. Returns property name used as ID.
+
 General usage: `get_<node_label>_id_type()`
+
+
 
 
 
