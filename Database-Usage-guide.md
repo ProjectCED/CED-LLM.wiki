@@ -49,6 +49,8 @@ Work in progress, this might be outdated as new properties can be added at any t
   - DATETIME (when node was created, replacement for name)
 
 
+***
+
 ## Node properties
 Usage:
 `NodeProperties.<node_label>.<property_name>`
@@ -56,6 +58,8 @@ Example:
 `NodeProperties.UserSettings.NAME` for accessing `'name'`-property in UserSettings
 
 Implemented using Enum-library. NodeProperties acts as "parent"-class and all individual node-labels are it's children classes.
+
+***
 
 ## Public functions
 Usage:
@@ -82,6 +86,27 @@ Special cases:
 ### Creating/modifying property values
 
 General usage: `set_<node_label>_property(id, new_data)`
+
+### Removing property value
+This also removes property (the "property_name" part)
+
+General usage: `remove_<node_label>_property(id, property_name)`
+
+### Get property value
+Get specific property value from some node
+
+General usage: `lookup_<node_label>_property(id, property_name)`
+
+### Delete node
+On the background there can be 2 things happening:
+- Node just deletes itself (example: blueprint)
+- Node deletes itself and also connected nodes. (example: project deletes all results)
+
+General usage: `delete_<node_label>(id)`
+
+### Getting private variable id_type
+Not sure if needed. Returns property name used as ID.
+General usage: `get_<node_label>_id_type()`
 
 
 
