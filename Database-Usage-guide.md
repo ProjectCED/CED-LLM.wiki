@@ -45,9 +45,11 @@ Work in progress, this might be outdated as new properties can be added at any t
 - Project:
   - Stores information about one project.
   - Contains information about results that has been analysed in it as relationship (BELONGS_TO).
+  - ID (internal)
   - NAME
 - ResultBlueprint:
   - Stores analysis information that is linked to parent project with relationship (BELONGS_TO).
+  - ID (internal)
   - FILENAME (Dataset filename, replaces node usage)
   - RESULT (analysis result string)
   - DATETIME (when node was created, replacement for name)
