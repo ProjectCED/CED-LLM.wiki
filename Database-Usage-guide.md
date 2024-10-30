@@ -19,8 +19,8 @@ Work in progress, this might be outdated as new properties can be added at any t
   - 'name' as ID which has a static value 'Global'. Only one node of this kind.
 - UserSettings:
   - Stores individual user settings.
-  - ID as 'user_name'
-  - NAME as 'name'
+  - 'user_name' as ID
+  - NAME
 - Dataset:
   - Stores file name of the dataset used for various steps. 
   - Currently might only contain one property ('file_name'), so using enum wouldn't be needed
