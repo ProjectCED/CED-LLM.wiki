@@ -1,0 +1,62 @@
+# Database usage guide
+
+Includes 3 different areas:
+- Node properties for making sure there won't be typos elsewhere relating to property names.
+- Public functions
+- Dummy database. A pre-filled database for quickly testing elsewhere (backend/frontend).
+
+## Node properties
+
+Usage:
+`from app.database import NodeProperties`
+`NodeProperties.<node_label>.<property_name>`
+Example:
+`NodeProperties.UserSettings.NAME` for accessing `'name'`-property
+
+Implemented using Enum-library. NodeProperties acts as "parent"-class and all individual node-labels are it's children classes.
+
+### Node labels:
+All ID's being unique
+All nodes include unit-testing related enums TEST_PASS and TEST_FAIL.
+Work in progress, this might be outdated as new properties can be added at any time.
+
+- GlobalSettings
+  - Stores possible settings related to program.
+  - 'name' as ID which has a static value 'Global'. Only one node of this kind.
+- UserSettings:
+  - Stores individual user settings.
+  - ID as 'user_name'
+  - NAME as 'name'
+- Dataset:
+  - Stores file name of the dataset used for various steps. 
+  - Currently might only contain one property ('file_name'), so using enum wouldn't be needed
+  - Could also just be included as a string on it's "parent" node.
+  - ID (internal)
+- DataModel:
+  - Stores classification information.
+  - ID (internal)
+  - NAME
+  - NODE_LABELS
+  - RELATIONSHIP_TYPES
+- Blueprint:
+  - Stores first stage analysis information.
+  - ID (internal)
+  - NAME
+  - DESCRIPTION
+  - QUESTIONS
+- AnalyzeModel:
+  - Further analysis information
+  - NAME
+  - KEYWORDS
+- Project:
+  - Stores information about one project.
+  - Contains information about results that has been analysed in it as relationship (BELONGS_TO).
+  - NAME
+- ResultBlueprint:
+  - Stores analysis information that is linked to parent project with relationship (BELONGS_TO).
+  - FILENAME (Dataset filename, replaces node usage)
+  - RESULT (analysis result string)
+  - DATETIME (when node was created, replacement for name)
+
+
+
