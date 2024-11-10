@@ -1,0 +1,50 @@
+# Pytest
+
+## Making tests
+
+Add a .py file that starts with "test_" into tests-folder.
+
+Containing:
+```
+import pytest
+from app.<your_module> import <your_class>
+```
+
+Useful things to know:
+
+Scope:
+- function: The fixture is created and destroyed for each test function (default).
+- class: The fixture is created once per test class and destroyed after all tests in the class run.
+- module: The fixture is created once per module and destroyed after all tests in the module run.
+- session: The fixture is created once per test session and destroyed after all tests in the session complete.
+
+example:
+```
+@pytest.fixture(scope="module")
+```
+
+This is run after every test case:
+```
+@pytest.fixture(autouse=True)
+```
+
+Adding classes to bunch up tests can be useful for clarity.
+
+Example:
+
+![image](https://github.com/user-attachments/assets/5d5fce21-a0a4-4b1a-9b21-fdcbf3579662)
+
+
+## Running the test
+
+Windows powershell (vs code terminal):
+In backend-folder:
+```
+$env:PYTHONPATH = (Get-Location).Path
+```
+then run pytest with:
+```
+pytest -p no:warnings
+```
+and you should get something like this:
+![image](https://github.com/user-attachments/assets/06ba2339-ba50-4faa-82f6-67d9a1f7637f)
