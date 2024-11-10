@@ -12,8 +12,11 @@ Containing:
 import pytest
 from app.<your_module> import <your_class>
 ```
+### Useful things to know:
 
-Useful things to know:
+Naming:
+- Test function starting with "test_"
+- Classes used for testing starting with "Test"
 
 Scope:
 - function: The fixture is created and destroyed for each test function (default).
