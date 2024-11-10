@@ -4,6 +4,9 @@
 
 Add a .py file that starts with "test_" into tests-folder.
 
+![image](https://github.com/user-attachments/assets/cb75770c-925e-4624-a8d3-7f6f709d93e5)
+
+
 Containing:
 ```
 import pytest
