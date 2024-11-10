@@ -21,27 +21,12 @@ Work in progress, this might be outdated as new properties can be added at any t
   - Stores individual user settings.
   - 'user_name' as ID
   - NAME
-- Dataset:
-  - Stores file name of the dataset used for various steps. 
-  - Currently might only contain one property ('file_name'), so using enum wouldn't be needed
-  - Could also just be included as a string on it's "parent" node.
-  - ID (internal)
-- DataModel:
-  - Stores classification information.
-  - ID (internal)
-  - NAME
-  - NODE_LABELS
-  - RELATIONSHIP_TYPES
 - Blueprint:
   - Stores first stage analysis information.
   - ID (internal)
   - NAME
   - DESCRIPTION
   - QUESTIONS
-- AnalyzeModel:
-  - Further analysis information
-  - NAME
-  - KEYWORDS
 - Project:
   - Stores information about one project.
   - Contains information about results that has been analysed in it as relationship (BELONGS_TO).
@@ -85,11 +70,10 @@ Directional relationships between (A)-[RELATIONSHIP]->(B).
 
 Function name acts as restriction for typos.
 
-- `connect_dataset_to_data_model(a, b)`
-- `connect_dataset_to_analyze_model(a, b)`
-- `connect_dataset_to_project(a, b)`
 - `connect_result_blueprint_to_project(a, b)`
 - `connect_used_blueprint_to_result_blueprint(a, b)`
+- `connect_blueprint_to_user_settings(a, b)`
+- `connect_project_to_user_settings(a, b)`
 
 ### Adding new nodes
 Adds empty node to database and returns it's ID.
@@ -103,8 +87,6 @@ Special cases:
 
 General usage: `set_<node_label>_property(id, property_name, new_data)`
 
-Special cases:
-- For Dataset(node) case, there is no property_name parameter.
 
 ### Removing property value
 This also removes property (the "property_name" part)
@@ -128,9 +110,6 @@ Returns a list from specific node labels: ID and (NAME or DATETIME) depending on
 
 General usage: `lookup_<node_label>_nodes()`
 
-Special cases:
-- For UsedDatasets: `lookup_used_dataset_nodes_used_data_model(parent_node_id)`
-- For UsedDataModel: `lookup_used_data_model_nodes_result_blueprint(parent_node_id)`
 
 ### Special cases:
 - Copy blueprint to used-variant: `copy_to_used_blueprint_node(id)`
