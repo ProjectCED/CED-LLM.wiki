@@ -18,6 +18,12 @@ Naming:
 - Test function starting with "test_"
 - Classes used for testing starting with "Test"
 
+Grouping up tests on high level:
+1. Add mark to pytest.ini in backend directory
+2. Either use:
+- `pytestmark = pytest.mark.<mark_name>` for whole file (once after imports)
+- `@pytest.mark.<mark_name>` for individual function (just before each function)
+
 Scope:
 - function: The fixture is created and destroyed for each test function (default).
 - class: The fixture is created once per test class and destroyed after all tests in the class run.
@@ -43,6 +49,7 @@ Example:
 
 ## Running the test
 
+2 ways
 Windows powershell (vs code terminal):
 In backend-folder:
 ```
@@ -51,6 +58,10 @@ $env:PYTHONPATH = (Get-Location).Path
 then run pytest with:
 ```
 pytest -p no:warnings
+```
+or with using marks
+```
+pytest -m <mark_name> no:warnings
 ```
 and you should get something like this:
 ![image](https://github.com/user-attachments/assets/06ba2339-ba50-4faa-82f6-67d9a1f7637f)
