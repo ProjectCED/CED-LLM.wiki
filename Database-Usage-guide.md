@@ -112,7 +112,8 @@ General usage: `lookup_<node_label>_nodes()`
 
 
 ### Special cases:
-- Copy blueprint to used-variant: `copy_to_used_blueprint_node(id)`
+- Copy blueprint to used-variant: `copy_to_used_blueprint_node(blueprint_id)`
+- Copy back used-variant to blueprint: `copy_to_blueprint_node(used_blueprint_id)`
 
 ### Getting private variable id_type
 Not sure if needed. Returns property name used as ID.
