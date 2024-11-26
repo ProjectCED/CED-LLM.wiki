@@ -50,7 +50,7 @@ Example:
 ## Running the test
 
 2 ways
-Windows powershell (vs code terminal):
+Windows powershell (VS code terminal):
 In backend-folder:
 ```
 $env:PYTHONPATH = (Get-Location).Path
@@ -61,7 +61,7 @@ pytest -p no:warnings
 ```
 or with using marks
 ```
-pytest -m <mark_name> no:warnings
+pytest -m <mark_name> -p no:warnings
 ```
 and you should get something like this:
 ![image](https://github.com/user-attachments/assets/06ba2339-ba50-4faa-82f6-67d9a1f7637f)
