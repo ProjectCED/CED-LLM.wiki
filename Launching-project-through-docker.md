@@ -37,8 +37,12 @@ When actively changing file contents (development), `docker-compose down -v` int
 ## Design
 ### Components:
 - Frontend
+  - Ports: 5173
 - Backend
+  - Expose: 5000
 - Neo4j (database)
+  - Expose: 7687
+  - Has volumes for data, logs, plugins(not used)
 
 ### Network isolation
 Outside <-(5173)-> Frontend <-(5000)-> Backend <-(7687)-> Database.
