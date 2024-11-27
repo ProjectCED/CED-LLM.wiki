@@ -38,8 +38,10 @@ When actively changing file contents (development), `docker-compose down -v` int
 ### Components:
 - Frontend
   - Ports: 5173 (accessible from outside)
+  - Depends on: Backend
 - Backend
   - Expose: 5000 (internal network)
+  - Depends on: Neo4j
 - Neo4j-community (database)
   - Community version allows only one user: neo4j
   - Expose: 7687 (internal network)
