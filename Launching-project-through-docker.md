@@ -40,7 +40,8 @@ When actively changing file contents (development), `docker-compose down -v` int
   - Ports: 5173 (accessible from outside)
 - Backend
   - Expose: 5000 (internal network)
-- Neo4j (database)
+- Neo4j-community (database)
+  - Community version allows only one user: neo4j
   - Expose: 7687 (internal network)
   - Has volumes for data, logs and plugins(not used).
 
