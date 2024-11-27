@@ -52,4 +52,4 @@ Example: Frontend doesn't have network access to Database.
 
 ### Health checks
 - Backend tested health with port 5000 being "functional"
-- Database tested health with ping()
+- Neo4j (database) tested health with ping()
