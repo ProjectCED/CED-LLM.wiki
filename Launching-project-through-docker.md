@@ -16,7 +16,7 @@ docker-compose doesn't allow:
 ```
 docker-compose up
 docker-compose --env-file /path/to/your/.env up # if .env file somewhere else than in same directory
-docker-compose up -d # detached, will stay up on background
+docker-compose up -d # detached, will stay up in background
 docker-compose up --build # use this after file changes
 ```
 
