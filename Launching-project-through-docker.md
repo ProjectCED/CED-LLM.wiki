@@ -18,6 +18,7 @@ docker-compose up
 docker-compose --env-file /path/to/your/.env up # if .env file somewhere else than in same directory
 docker-compose up -d # detached, will stay up in background
 docker-compose up --build # use this after file changes
+docker-compose up neo4j --build # use this for having database to run database related tests
 ```
 
 ### Container status (mainly with -d usage):
