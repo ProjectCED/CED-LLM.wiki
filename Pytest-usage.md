@@ -66,7 +66,7 @@ pytest -m <mark_name> -p no:warnings
 and you should get something like this:
 ![image](https://github.com/user-attachments/assets/06ba2339-ba50-4faa-82f6-67d9a1f7637f)
 
-## Docker database
+## Testing with Docker database
 - Go edit back "ports" for neo4j in docker-compose.yml (7474 and 7687)
 - Use the following to start the neo4j only `docker-compose up neo4j --build` 
 - Be sure to have matching credentials between .env and docker-compose.yml for neo4j
