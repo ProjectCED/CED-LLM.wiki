@@ -1,6 +1,6 @@
 # Standalone docker database
 - Go uncomment "ports:" back for neo4j in docker-compose.yml (7474 and 7687)
-- Use the following to start the neo4j only `docker-compose up neo4j --build` 
+- Use the following to start the neo4j only `docker-compose up neo4j --build`. More details for docker-compose usage in [here](https://github.com/ProjectCED/CED-LLM/wiki/Launching-project-through-docker).
 - Be sure to have matching credentials between .env and docker-compose.yml for neo4j
 - You can now access the database from app through localhost:7687
 - Manage the database from browser through localhost:7474 (Neo4j browser style).
