@@ -67,7 +67,7 @@ and you should get something like this:
 ![image](https://github.com/user-attachments/assets/06ba2339-ba50-4faa-82f6-67d9a1f7637f)
 
 ## Testing with Docker database
-- Go edit back "ports" for neo4j in docker-compose.yml (7474 and 7687)
+- Go uncomment "ports:" back for neo4j in docker-compose.yml (7474 and 7687)
 - Use the following to start the neo4j only `docker-compose up neo4j --build` 
 - Be sure to have matching credentials between .env and docker-compose.yml for neo4j
 - Now run database tests: `pytest -m database -p no:warnings`
