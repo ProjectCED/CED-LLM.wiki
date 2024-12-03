@@ -1,4 +1,13 @@
-# Installing
+# Standalone docker database
+- Go uncomment "ports:" back for neo4j in docker-compose.yml (7474 and 7687)
+- Use the following to start the neo4j only `docker-compose up neo4j --build` 
+- Be sure to have matching credentials between .env and docker-compose.yml for neo4j
+- You can now access the database from app through localhost:7687
+- Manage the database from browser through localhost:7474 (Neo4j browser style).
+
+Notes: Because this is a community version, it has more limited features like user access.
+
+# Installing official Neo4j app
 
 https://neo4j.com/deployment-center/
 
@@ -9,7 +18,7 @@ Neo4j Desktop app (be sure to choose correct OS):
 - Put "Tampere University" as company
 - They give an activation code to register the product, but this is optional. I skipped this (asked when starting the program for the first time).
 
-# First launch
+## First launch
 - Neo4j Desktop automatically creates the movie-example, you can use this (`debug_clear_all()` or `MATCH (n) DETACH DELETE n` ) or start a new project.
 
 - New project:
@@ -43,14 +52,14 @@ Neo4j Desktop app (be sure to choose correct OS):
 
 ![image](https://github.com/user-attachments/assets/c4e279f5-69c1-4382-855b-8f3b9491b2ec)
 
-# Installing plugins (APOC)
+## Installing plugins (APOC)
 - Clicking on database name -bar (neo4j 5.20.0 active...) will pop up Plugins on the side. Choose to install APOC.
 
 ![image](https://github.com/user-attachments/assets/d2bcd99f-ee0b-4778-a63c-87f16e9ea299)
 
 
 
-# Important
+## Important
 
 - If database is active before running `flask run`, you will get this
 
@@ -64,7 +73,7 @@ Neo4j Desktop app (be sure to choose correct OS):
 - After this it's fine to start them in what ever order.
 
 
-# Useful stuff in Neo4j Browser
+## Useful stuff in Neo4j Browser
 
 Write these querys at top one at a time to add them in favorite list:
 - `MATCH (n) DETACH DELETE n`   (delete everything)
@@ -74,11 +83,11 @@ After running the command press star to add it to favorite list
 
 ![image](https://github.com/user-attachments/assets/0d538c76-38ff-4f2a-aeea-129e2c083c7b)
 
-# Logs location
+## Logs location
 
 ![image](https://github.com/user-attachments/assets/8ac7cf14-ada4-4dfe-9122-bab9ff3a0d1f)
 
-# Bloom
+## Bloom
 
 Bloom is a graphical version of Neo4j Browser. Doesn't need to know cypher query language to use. Had some problems launching it at some times, restarting program/database seemed to work... (maybe)
 
