@@ -126,7 +126,7 @@ General usage: `get_<node_label>_id_type()`
 
 ***
 
-## Dummy database
+# Dummy database
 Fills database with data to quickly test things in backend/frontend.
 
 Usage:
