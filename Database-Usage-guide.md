@@ -1,5 +1,8 @@
 # Database usage guide
 
+# WARNING: refactored public functions [#161](https://github.com/ProjectCED/CED-LLM/pull/161), but old functions still work
+
+
 Includes 3 different areas:
 - [Node properties](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#node-properties) for making sure there won't be typos elsewhere relating to property names.
 - [Public functions](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#public-functions)
