@@ -3,7 +3,10 @@
 
 Changes from [Version 6](https://github.com/user-attachments/files/17691569/Database.design.v6.pdf)
 - Added back all the designed elements
-- Added colors to specify which components are implemented at what level. (implemented/partially implemented/designed)
+- Added colors to specify which components are implemented at what level.
+  - Implemented: "fully" implemented
+  - Partially implemented: some parts implemented
+  - Designed: no implementation
 
 Changes from [Version 5](https://github.com/user-attachments/files/17553647/Database.design.v5.pdf)
 - Removed "further analysis" part of the program. (still can see it on the side)
