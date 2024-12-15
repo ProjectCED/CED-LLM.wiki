@@ -59,7 +59,7 @@ then run pytest with:
 ```
 pytest -p no:warnings
 ```
-or with using marks
+or with using marks. Mark names are found in `pytest.ini`
 ```
 pytest -m <mark_name> -p no:warnings
 ```
