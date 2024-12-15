@@ -9,7 +9,7 @@ Includes 3 different areas:
 
 Might be useful to also see [database design](https://github.com/ProjectCED/CED-LLM/wiki/Database-design)
 
-### Enums:
+# Enums:
 
 ## Node Labels
 All allowed node labels and their id variable name.
