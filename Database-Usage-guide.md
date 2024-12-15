@@ -31,7 +31,7 @@ class NodeLabels(Enum):
 ```
 
 ## Node Relationships:
- All allowed relationships.
+All allowed relationships.
 ```
 class _NodeRelationships(Enum):
     RESULT_BLUEPRINT_TO_PROJECT = (NodeLabels.RESULT_BLUEPRINT, NodeLabels.PROJECT, "BELONGS_TO")
@@ -71,10 +71,6 @@ Work in progress, this might be outdated as new properties can be added at any t
   - RESULT (analysis result string)
   - DATETIME (when node was created, replacement for name)
 
-
-***
-
-## Node properties
 Usage:
 
 `NodeProperties.<node_label>.<property_name>`
@@ -84,7 +80,7 @@ Example:
 `set_node_property(<id>, NodeLabels.USER_SETTINGS, NodeProperties.UserSettings.NAME, <new_data>)` for accessing `'name'`-property in UserSettings
 
 
-## Public functions
+# Public functions
 
 
 Usage:
