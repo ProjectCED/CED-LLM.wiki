@@ -4,15 +4,29 @@
 
 
 Includes 3 different areas:
-- [Node properties](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#node-properties) for making sure there won't be typos elsewhere relating to property names.
+- [Enums](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#enums) for making sure there won't be typos elsewhere relating to property names.
 - [Public functions](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#public-functions)
 - [Dummy database](https://github.com/ProjectCED/CED-LLM/wiki/Database-Usage-guide#dummy-database). A pre-fills database for quickly testing elsewhere (backend/frontend).
 
 Might be useful to also see [database design](https://github.com/ProjectCED/CED-LLM/wiki/Database-design)
 
-### Node labels:
-All ID's being unique.
+### Enums:
+```
+class NodeLabels(Enum):
+    """
+    All allowed node labels and their id variable name.
+    """
+    GLOBAL_SETTINGS = ("GlobalSettings", 'id')
+    USER_SETTINGS = ("UserSettings", 'id')
+    BLUEPRINT = ("Blueprint", 'id')
+    PROJECT = ("Project", 'id')
+    RESULT_BLUEPRINT = ("ResultBlueprint", 'id')
+    USED_BLUEPRINT = ("UsedBlueprint", 'id')
+```
 
+
+
+### Node Properties:
 All nodes include unit-testing related enums TEST_PASS and TEST_FAIL.
 
 Work in progress, this might be outdated as new properties can be added at any time.
