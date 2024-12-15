@@ -1,5 +1,7 @@
 # Pytest
 
+Notice: If there are database errors on tests that are unrelated to database, database is initialized somewhere. Perhaps still at start of `backend_api.py`.
+
 ## Making tests
 
 Add a .py file that starts with "test_" into tests-folder.
