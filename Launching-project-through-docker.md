@@ -19,6 +19,7 @@ docker-compose --env-file /path/to/your/.env up # if .env file somewhere else th
 docker-compose up -d # detached, will stay up in background
 docker-compose up --build # use this after file changes
 docker-compose up <container_name> --build # use this for launching specific container, useful for launching database for unit-tests
+docker-compose up --no-deps backend frontend neo4j # if launching without possible local LLM. Maybe LLM can't run on hardware.
 ```
 
 ### Container status (mainly with -d usage):
@@ -48,9 +49,12 @@ When actively changing file contents (development), `docker-compose down -v` int
   - Community version allows only one user: neo4j
   - Expose: 7687 (internal network)
   - Has volumes for data, logs and plugins(not used).
+- Possible local LLM
+  - ollama:latest
 
 ### Network isolation
 Outside <-(5173)-> Frontend <-(5000)-> Backend <-(7687)-> Database.
+Possible local LLM is connected to backend only.
 
 Example: Frontend doesn't have network access to Database.
 
