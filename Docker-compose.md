@@ -1,6 +1,6 @@
 Allows the whole project to be launched with just Docker installed.
 
-**NOTICE:** When running with local Mistral(ollama container), the container needs to install Mistral after it's up. Other containers won't notice this and will be up long before ollama-container is really ready. It will need to download ~4GB. This problem is only there for the initial run, Mistral will be stored in volume for restarts.
+**NOTICE:** When running with local Mistral(ollama container), the container needs to install Mistral after it's up. Backend will be waiting up to 500 seconds for ollama to become healthy. Ollama will need to download ~4GB on first run. Mistral will be stored in volume so restarts will be fast.
 
 ## Updating docker-compose after project dependency changes
 
